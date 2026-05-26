@@ -1,0 +1,8 @@
+frontend/
+.venv/
+vietnamese_legals/
+qdrant
+API_KEY.txt
+Dataflow.txt
+.idea/
+__pycache__/
